@@ -31,4 +31,6 @@ Changes to `autoconf.h`:
 ```
 
 ## Build
-```make && make fullzip```
+```
+make && make fullzip
+```
