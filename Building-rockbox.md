@@ -14,6 +14,8 @@ Configure with the following options:
 
 Changes to `Makefile`:
 ```
+export MEMORYSIZE=32
+
 export LDOPTS= -lm -ldl -L/usr/lib -lSDL2 -lpthread
 
 export RBDIR=/tmp/rockbox
