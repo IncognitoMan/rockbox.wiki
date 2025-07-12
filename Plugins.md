@@ -72,6 +72,16 @@ This simple graphics demo draws a mosaic picture on the screen of the player.
 
 This demo shows the shape of the sound samples that make up the music being played. At faster speed rates, the player is less responsive to user input and music may start to skip. 
 
+|           Key           |              Action             |
+|:-----------------------:|:-------------------------------:|
+|   DPAD UP<br>DPAD DOWN  |    Increase / decrease volume   |
+| DPAD LEFT<br>DPAD RIGHT |    Increase / decrease speed    |
+|            R1           |    Toggle drawing orientation   |
+|            A            |          Pause the demo         |
+|            X            |   Toggle filled / curve / plot  |
+|            B            | Toggle whether to scroll or not |
+|            Y            |               Quit              |
+
 ***
 
 #### Pictureflow
