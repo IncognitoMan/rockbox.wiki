@@ -107,17 +107,57 @@ This demo shows the shape of the sound samples that make up the music being play
 #### Plasma
 [[https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-plasma-320x240x16.png]]
 
+Plasma is a demo displaying a 80’s style retro plasma effect. 
+
+|          Key         |               Action               |
+|:--------------------:|:----------------------------------:|
+| DPAD UP<br>DPAD DOWN | Increase/decrease plasma frequency |
+|           A          |           Randomize color          |
+|           Y          |                Quit                |
+
 ***
 
 #### Rocklife
 [[https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-rocklife-320x240x16.png]]
+
+This an implementation of J. H. Conway’s Game of Life (see http://en.wikipedia.org/wiki/Conway%27s_Game_of_Life for a detailed description).
+
+Rockbox can open files with a configuration description (.cells files). Just “play” such file and the game configuration stored in it will be loaded into this plugin.
+
+A .cells file is a text file. A capital ‘O’ marks a live cell, a dot marks a dead cell, all other characters are ignored. Everything on a line starting with an exclamation sign (and including it) is a comment and is ignored. 
+
+|     Key    |           Action          |
+|:----------:|:-------------------------:|
+|  DPAD LEFT | Status (only when paused) |
+| DPAD RIGHT |      Next generation      |
+|  DPAD DOWN |     Change growth mode    |
+|      A     |         Play/pause        |
+|      Y     |            Quit           |
 
 ***
 
 #### Starfield
 [[https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-starfield-320x240x16.png]]
 
+Starfield simulation (like the classic screensaver). 
+
+|           Key           |               Action              |
+|:-----------------------:|:---------------------------------:|
+| DPAD LEFT<br>DPAD RIGHT | Increase/decrease number of stars |
+|   DPAD UP<br>DPAD DOWN  |      Increase/decrease speed      |
+|            A            |           Change colors           |
+|            Y            |                Quit               |
+
 ***
 
 #### VU Meter
 [[https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-vumeter-320x240x16.png]]
+
+This is a VU meter, which displays the volume of the left and right audio channels. There are 3 types of meter selectable. The analogue meter is a classic needle style. The digital meter is modelled after LED volume displays, and the mini-meter option allows for the display of small meters in addition to the main display (as above). From the settings menu the decay time for the meter (its memory), the meter type and the meter scale can be changed. 
+
+|          Key         |          Action          |
+|:--------------------:|:------------------------:|
+| DPAD UP<br>DPAD DOWN | Increase/decrease Volume |
+|           X          |         Settings         |
+|           A          |           Help           |
+|           Y          |           Quit           |
