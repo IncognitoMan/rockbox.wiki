@@ -2,14 +2,21 @@
 ## Demos
 
 #### Demystify
+[[https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-demystify-320x240x16.png]]
 
-<p align="center">
-  <img src="https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-demystify-320x240x16.png"/>
-</p>
+Demystify is a screen saver like demo.
+
+|           Key           |           Action          |
+|:-----------------------:|:-------------------------:|
+|   DPAD UP<br>DPAD DOWN  |    Add / remove polygon   |
+| DPAD LEFT<br>DPAD RIGHT | Increase / decrease speed |
+|            Y            |            Quit           |
 
 ***
 
 #### FFT
+
+This plugin is a basic frequency analyzer with 3 different frequency-amplitude plots (lines, bars, and spectrogram). 
 
 ***
 
@@ -18,10 +25,16 @@
 ***
 
 #### Fire
+[[https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-fire-320x240x16.png]]
 
-<p align="center">
-  <img src="https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-fire-320x240x16.png"/>
-</p>
+Fire is a demo displaying a fire effect. 
+
+|          Key         |                Action                |
+|:--------------------:|:------------------------------------:|
+| DPAD UP<br>DPAD DOWN | Increase / decrease number of flames |
+|       DPAD LEFT      |           Toggle flame type          |
+|      DPAD RIGHT      |         Toggle moving flames         |
+|           Y          |                 Quit                 |
 
 ***
 
@@ -31,21 +44,33 @@
 
 #### Matrix
 
+This plugin is a visual demo resembling the scrolling code from “The Matrix” (https://en.wikipedia.org/wiki/The_Matrix). 
+
+| Key | Action |
+|:---:|:------:|
+|  Y  |  Quit  |
+
 ***
 
-#### Mosaic
+#### Mosaique
 
-<p align="center">
-  <img src="https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-mosaic-320x240x16.png"/>
-</p>
+[[https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-mosaic-320x240x16.png]]
+
+This simple graphics demo draws a mosaic picture on the screen of the player.
+
+|     Key    |            Action            |
+|:----------:|:----------------------------:|
+| DPAD RIGHT |       Adjust the speed.      |
+|      A     | Restart the drawing process. |
+|      Y     |             Quit             |
 
 ***
 
 #### Oscilloscope
 
-<p align="center">
-  <img src="https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-oscilloscope-320x240x16.png"/>
-</p>
+[[https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-oscilloscope-320x240x16.png]]
+
+This demo shows the shape of the sound samples that make up the music being played. At faster speed rates, the player is less responsive to user input and music may start to skip. 
 
 ***
 
