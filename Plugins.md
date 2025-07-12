@@ -45,15 +45,24 @@ Fire is a demo displaying a fire effect.
 
 #### Fireworks
 
+This plugin simulates a fireworks display.
+
+| Key | Action |
+|:---:|:------:|
+|  A  | Launch |
+|  Y  |  Quit  |
+
 ***
 
 #### Matrix
 
 This plugin is a visual demo resembling the scrolling code from “The Matrix” (https://en.wikipedia.org/wiki/The_Matrix). 
 
-| Key | Action |
-|:---:|:------:|
-|  Y  |  Quit  |
+|          Key         |          Action         |
+|:--------------------:|:-----------------------:|
+| DPAD UP<br>DPAD DOWN | Decrease/Increase speed |
+|           A          |          Pause          |
+|           Y          |           Quit          |
 
 ***
 
