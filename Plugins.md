@@ -18,9 +18,14 @@ Demystify is a screen saver like demo.
 
 This plugin is a basic frequency analyzer with 3 different frequency-amplitude plots (lines, bars, and spectrogram). 
 
-***
-
-#### Fireworks
+|           Key           |                       Action                       |
+|:-----------------------:|:--------------------------------------------------:|
+|         DPAD UP         |             Toggle drawing orientation             |
+|        DPAD DOWN        |                Toggle frequency type               |
+| DPAD LEFT<br>DPAD RIGHT | Switch between views<br>(Lines, Bars, Spectrogram) |
+|            A            |                     Window type                    |
+|          Hold A         |                   Amplitude Type                   |
+|            Y            |                        Quit                        |
 
 ***
 
