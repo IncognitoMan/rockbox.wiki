@@ -102,6 +102,19 @@ This demo shows the shape of the sound samples that make up the music being play
 #### Pictureflow
 [[https://github.com/IncognitoMan/rockbox/blob/master/manual/plugins/images/ss-pictureflow-320x240x16.png]]
 
+PictureFlow is a visual browser for your albums. After you’ve selected something to play, PictureFlow will continue running by default, or can optionally show the WPS. Using the context menu, songs can be added to the dynamic playlist or other playlists directly from PictureFlow. Various metadata, such as format, length or year of an album or its songs can also be displayed.
+
+|           Key           |           Action          |
+|:-----------------------:|:-------------------------:|
+| DPAD LEFT<br>DPAD RIGHT |   Scroll through albums   |
+|   DPAD UP<br>DPAD DOWN  | Scroll through track list |
+|            A            |           Select          |
+|          Hold A         |        Context menu       |
+|            X            |         Enter WPS         |
+|            B            |            Menu           |
+|            Y            |         Back/Quit         |
+
+
 ***
 
 #### Plasma
